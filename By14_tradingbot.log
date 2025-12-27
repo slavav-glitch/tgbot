@@ -1,0 +1,93 @@
+2025-12-09 00:09:51,870 ERROR   No TG_BOT_TOKEN provided. Set env TG_BOT_TOKEN or pass --token
+2025-12-09 00:11:10,367 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 00:11:10,367 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 00:11:10,369 INFO    Flask webhook thread started on port 5000
+2025-12-09 00:11:10,372 INFO    Нет пользователей для тестового сигнала.
+2025-12-09 00:11:10,373 INFO    Starting bot polling...
+2025-12-09 22:27:22,162 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 22:27:22,163 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 22:27:22,165 INFO    Flask webhook thread started on port 5000
+2025-12-09 22:27:22,166 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 22:27:22,167 INFO    Starting bot polling...
+2025-12-09 22:28:56,631 INFO    Bot exited
+2025-12-09 22:32:39,337 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 22:32:39,338 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 22:32:39,339 INFO    Flask webhook thread started on port 5000
+2025-12-09 22:32:39,340 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 22:32:39,341 INFO    Starting bot polling...
+2025-12-09 22:41:38,475 INFO    Bot exited
+2025-12-09 22:41:50,436 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 22:41:50,436 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 22:41:50,438 INFO    Flask webhook thread started on port 5000
+2025-12-09 22:41:50,439 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 22:41:50,439 INFO    Starting bot polling...
+2025-12-09 22:47:41,676 INFO    Bot exited
+2025-12-09 22:50:30,985 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 22:50:30,986 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 22:50:30,989 INFO    Flask webhook thread started on port 5000
+2025-12-09 22:50:30,991 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 22:50:30,992 INFO    Starting bot polling...
+2025-12-09 23:00:28,237 INFO    Bot exited
+2025-12-09 23:00:39,935 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 23:00:39,936 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 23:00:39,937 INFO    Flask webhook thread started on port 5000
+2025-12-09 23:00:39,939 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 23:00:39,940 INFO    Starting bot polling...
+2025-12-09 23:07:38,303 INFO    Bot exited
+2025-12-09 23:07:50,710 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 23:07:50,710 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 23:07:50,711 INFO    Flask webhook thread started on port 5000
+2025-12-09 23:07:50,712 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 23:07:50,713 INFO    Starting bot polling...
+2025-12-09 23:09:05,133 INFO    Bot exited
+2025-12-09 23:09:17,676 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 23:09:17,677 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 23:09:17,678 INFO    Flask webhook thread started on port 5000
+2025-12-09 23:09:17,679 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 23:09:17,680 INFO    Starting bot polling...
+2025-12-09 23:12:42,678 INFO    Bot exited
+2025-12-09 23:12:53,980 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 23:12:53,981 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 23:12:53,982 INFO    Flask webhook thread started on port 5000
+2025-12-09 23:12:53,984 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 23:12:53,986 INFO    Starting bot polling...
+2025-12-09 23:14:25,245 INFO    Bot exited
+2025-12-09 23:14:44,623 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 23:14:44,624 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 23:14:44,626 INFO    Flask webhook thread started on port 5000
+2025-12-09 23:14:44,628 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 23:14:44,630 INFO    Starting bot polling...
+2025-12-09 23:16:44,730 INFO    Bot exited
+2025-12-09 23:16:58,993 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-09 23:16:58,994 INFO    Bot startup complete. Delivery queue started.
+2025-12-09 23:16:58,995 INFO    Flask webhook thread started on port 5000
+2025-12-09 23:16:58,998 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-09 23:16:59,000 INFO    Starting bot polling...
+2025-12-09 23:22:56,525 INFO    Bot exited
+2025-12-10 23:36:24,608 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-10 23:36:24,608 INFO    Bot startup complete. Delivery queue started.
+2025-12-10 23:36:24,608 INFO    Flask webhook thread started on port 5000
+2025-12-10 23:36:24,608 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-10 23:36:24,608 INFO    Starting bot polling...
+2025-12-10 23:55:25,409 INFO    Bot exited
+2025-12-13 17:19:00,471 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-13 17:19:00,482 INFO    Bot startup complete. Delivery queue started.
+2025-12-13 17:19:00,483 INFO    Flask webhook thread started on port 5000
+2025-12-13 17:19:00,487 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-13 17:19:00,488 INFO    Starting bot polling...
+2025-12-14 20:52:39,116 INFO    Bot exited
+2025-12-14 20:53:02,772 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-14 20:53:02,772 INFO    Bot startup complete. Delivery queue started.
+2025-12-14 20:53:02,772 INFO    Flask webhook thread started on port 5000
+2025-12-14 20:53:02,778 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-14 20:53:02,778 INFO    Starting bot polling...
+2025-12-26 22:15:57,562 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-26 22:15:57,562 INFO    Bot startup complete. Delivery queue started.
+2025-12-26 22:15:57,562 INFO    Flask webhook thread started on port 5000
+2025-12-26 22:15:57,562 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-26 22:15:57,562 INFO    Starting bot polling...
+2025-12-27 15:22:35,455 INFO    DeliveryQueue started, rate=30/min (delay=2.00s)
+2025-12-27 15:22:35,457 INFO    Bot startup complete. Delivery queue started.
+2025-12-27 15:22:35,460 INFO    Flask webhook thread started on port 5000
+2025-12-27 15:22:35,463 INFO    Тестовый сигнал поставлен в очередь для 1 пользователей.
+2025-12-27 15:22:35,466 INFO    Starting bot polling...

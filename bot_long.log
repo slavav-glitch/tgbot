@@ -1,0 +1,47 @@
+2025-08-12 00:19:09,878 ERROR [signals_bot] TG_BOT_TOKEN is not set. Exiting.
+2025-08-12 00:22:26,592 INFO [signals_bot] Starting bot polling (press Ctrl+C to stop)...
+2025-08-12 00:22:26,927 INFO [signals_bot] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 00:22:26,928 INFO [signals_bot] Background tasks started
+2025-08-12 00:22:57,038 ERROR [signals_bot] DeliveryQueue error: Event loop is closed
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 474, in _worker
+    item = await self.q.get()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-08-12 14:02:09,268 INFO [signals_bot] Starting bot polling (press Ctrl+C to stop)...
+2025-08-12 14:02:09,545 INFO [signals_bot] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 14:02:09,545 INFO [signals_bot] Background tasks started
+2025-08-12 14:03:30,376 ERROR [signals_bot] DeliveryQueue error: Event loop is closed
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 474, in _worker
+    item = await self.q.get()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed

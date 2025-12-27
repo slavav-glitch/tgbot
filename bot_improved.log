@@ -1,0 +1,304 @@
+2025-08-12 14:38:28,570 ERROR [signals_bot_improved] TG_BOT_TOKEN is not set. Exiting.
+2025-08-12 14:41:52,883 ERROR [signals_bot_improved] TG_BOT_TOKEN is not set. Exiting.
+2025-08-12 14:43:18,432 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop)...
+2025-08-12 14:43:18,786 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 14:43:18,786 INFO [signals_bot_improved] Background tasks started
+2025-08-12 14:50:53,008 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 455, in _worker
+    self.task: Optional[asyncio.Task] = None
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-08-12 14:50:53,074 INFO [signals_bot_improved] periodic_price_logger exiting
+2025-08-12 14:53:55,984 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop)...
+2025-08-12 14:53:56,417 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 14:53:56,420 INFO [signals_bot_improved] Background tasks started
+2025-08-12 14:58:04,317 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 482, in _worker
+    item = await self.q.get()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-08-12 14:58:04,357 INFO [signals_bot_improved] periodic_price_logger exiting
+2025-08-12 14:58:22,175 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop)...
+2025-08-12 14:58:22,519 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 14:58:22,520 INFO [signals_bot_improved] Background tasks started
+2025-08-12 15:01:59,529 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 482, in _worker
+    item = await self.q.get()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-08-12 15:01:59,535 INFO [signals_bot_improved] periodic_price_logger exiting
+2025-08-12 15:03:02,745 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop)...
+2025-08-12 15:03:03,070 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 15:03:03,071 INFO [signals_bot_improved] Background tasks started
+2025-08-12 15:03:08,370 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 492, in _worker
+    item = await self.q.get()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-08-12 15:03:08,374 INFO [signals_bot_improved] periodic_price_logger exiting
+2025-08-12 15:05:32,861 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop)...
+2025-08-12 15:05:33,155 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 15:05:33,156 INFO [signals_bot_improved] Background tasks started
+2025-08-12 15:11:45,390 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 514, in _worker
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-08-12 15:11:45,419 INFO [signals_bot_improved] periodic_price_logger exiting
+2025-08-12 15:11:56,803 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop)...
+2025-08-12 15:11:57,162 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 15:11:57,162 INFO [signals_bot_improved] Background tasks started
+2025-08-12 15:12:38,794 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 553, in _worker
+    item = await self.q.get()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-08-12 15:12:38,802 INFO [signals_bot_improved] periodic_price_logger exiting
+2025-08-12 15:26:26,074 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop).
+2025-08-12 15:26:26,419 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-08-12 15:26:26,420 INFO [signals_bot_improved] Background tasks started
+2025-08-12 15:33:07,492 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 474, in _worker
+    self.delay = 60.0 / float(self.rate_per_min)
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-08-12 15:33:07,525 INFO [signals_bot_improved] periodic_price_logger exiting
+2025-11-04 12:36:03,308 ERROR [signals_bot_improved] TG_BOT_TOKEN is not set. Exiting.
+2025-11-04 12:39:39,873 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop).
+2025-11-04 12:39:39,977 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-11-04 12:39:39,977 INFO [signals_bot_improved] Background tasks started
+2025-11-04 12:39:40,443 ERROR [signals_bot_improved] Error sending to 6135601972: Not Found
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 425, in signal_loop
+    await app.bot.send_message(chat_id=uid, text=text)
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 3055, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 1100, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 630, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 810, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 698, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 727, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\request\_baserequest.py", line 197, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\request\_baserequest.py", line 374, in _request_wrapper
+    raise exception
+telegram.error.InvalidToken: Not Found
+2025-11-04 12:39:40,733 ERROR [signals_bot_improved] Fatal error in main: The token `7978830662: AAG7hxg0i8SHgYEXRrLOCUGT9nTIoUcHc4E` was rejected by the server.
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 845, in initialize
+    await self.get_me()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 1981, in get_me
+    return await super().get_me(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 976, in get_me
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 698, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 727, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\request\_baserequest.py", line 197, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\request\_baserequest.py", line 374, in _request_wrapper
+    raise exception
+telegram.error.InvalidToken: Not Found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 1098, in <module>
+    main()
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 1090, in main
+    build_application_and_run(
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 1041, in build_application_and_run
+    app.run_polling()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_application.py", line 1049, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_application.py", line 1014, in _bootstrap_initialize
+    await network_retry_loop(
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 93, in do_action
+    return await action_cb()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_application.py", line 489, in initialize
+    await self.bot.initialize()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 316, in initialize
+    await super().initialize()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 847, in initialize
+    raise InvalidToken(f"The token `{self._token}` was rejected by the server.") from exc
+telegram.error.InvalidToken: The token `7978830662: AAG7hxg0i8SHgYEXRrLOCUGT9nTIoUcHc4E` was rejected by the server.
+2025-11-04 12:39:41,286 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 496, in _worker
+    item = await self.q.get()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-11-04 12:39:41,312 INFO [signals_bot_improved] periodic_price_logger exiting
+2025-11-04 12:42:43,802 INFO [signals_bot_improved] Starting bot polling (press Ctrl+C to stop).
+2025-11-04 12:42:43,874 INFO [signals_bot_improved] DeliveryQueue started (dry_run=False, rate=30/min)
+2025-11-04 12:42:43,874 INFO [signals_bot_improved] Background tasks started
+2025-11-04 13:21:34,023 ERROR [signals_bot_improved] DeliveryQueue error
+Traceback (most recent call last):
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vladi\Desktop\tg bott\bot.py", line 496, in _worker
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 160, in get
+    getter.cancel()  # Just in case getter is not done yet.
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "C:\Users\vladi\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+2025-11-04 13:21:34,063 INFO [signals_bot_improved] periodic_price_logger exiting
